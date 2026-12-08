@@ -1,0 +1,14 @@
+# Build outputs & release binaries (distributed via GitHub Releases)
+dist/
+*.exe
+*.pdb
+
+# Embedded binary delta payload (built locally from stock + localized pcsuite)
+src/Resources/xapps_patchpack.gz
+
+# Temporary / backup files
+*.bak
+*.tmp
+*.xapps_tmp
+.DS_Store
+Thumbs.db
